@@ -12,7 +12,7 @@ stage = "UP"
 
 
 DOWN_ANGLE_THRESHOLD = 90  
-UP_ANGLE_THRESHOLD = 160 
+UP_ANGLE_THRESHOLD = 140    # Angle above which the arm is considered "up"
 
 def run_pushup_counter():
     global count, stage
